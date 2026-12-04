@@ -2,9 +2,9 @@ package com.axonivy.connector.sproof.rest;
 
 import java.io.IOException;
 
-import javax.ws.rs.Priorities;
-import javax.ws.rs.core.FeatureContext;
-import javax.ws.rs.core.MediaType;
+import jakarta.ws.rs.Priorities;
+import jakarta.ws.rs.core.FeatureContext;
+import jakarta.ws.rs.core.MediaType;
 
 import com.axonivy.connector.sproof.client.BoxValue;
 import com.fasterxml.jackson.annotation.JsonAutoDetect.Visibility;
@@ -19,7 +19,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.deser.std.StdDeserializer;
 import com.fasterxml.jackson.databind.module.SimpleModule;
 import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
-import com.fasterxml.jackson.jaxrs.json.JacksonJsonProvider;
+import com.fasterxml.jackson.jakarta.rs.json.JacksonJsonProvider;
 import com.sproof.sign.api.v1.client.AnyOfDocumentResponseBoxValue;
 import com.sproof.sign.api.v1.client.AnyOfSproofMemberSignaturePosition;
 import com.sproof.sign.api.v1.client.DocumentRecipientDetails;
