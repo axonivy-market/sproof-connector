@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://json-schema.axonivy.com/app/12.0.0/rest-clients.json
+# yaml-language-server: $schema=https://json-schema.axonivy.com/14.0/config/rest-clients.json
 RestClients:
   #**Secure digital signatures made easy.** Developed by **sproof** in Salzburg, Austria, this API allows you to integrate legally binding signature workflows directly into your application. 
   #
@@ -183,13 +183,14 @@ RestClients:
   #
   #
   #**[View Full Changelog](https://sign.sproof.com/api/v1/changelog)**
-  Sproof (sign.sproof.com API Documentation):
-    UUID: d39c224c-a0d6-48f7-aa80-4203da324cef
+  Sproof-signsproofcom-API-Documentation:
+    Name: Sproof (sign.sproof.com API Documentation)
     Url: https://sign.sproof.com/api/v1
     Features:
-    - com.axonivy.connector.sproof.rest.SproofFeature
+      - com.axonivy.connector.sproof.rest.SproofFeature
     Properties:
       JSON.Serialization.PROPERTY_INCLUSION: NON_NULL
     OpenAPI:
       SpecUrl: file:///C:/dev/AxonIvy/marketplace/sproof/ws/sproof-connector-modules/sproof-connector/src/openapi-corrected.json
       Namespace: com.sproof.sign.api.v1.client
+    LegacyUUID: d39c224c-a0d6-48f7-aa80-4203da324cef

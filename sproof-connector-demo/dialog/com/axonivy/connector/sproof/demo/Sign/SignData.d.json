@@ -1,0 +1,31 @@
+{
+  "$schema" : "https://json-schema.axonivy.com/14.0/project/data-class.json",
+  "simpleName" : "SignData",
+  "namespace" : "com.axonivy.connector.sproof.demo.Sign",
+  "fields" : [ {
+    "name" : "memberId",
+    "modifiers" : [ ]
+  }, {
+    "name" : "method",
+    "modifiers" : [ ]
+  }, {
+    "name" : "docMemberId",
+    "modifiers" : [ ]
+  }, {
+    "name" : "fileContent",
+    "type" : "Binary",
+    "modifiers" : [ ]
+  }, {
+    "name" : "streamedContent",
+    "type" : "org.primefaces.model.StreamedContent",
+    "modifiers" : [ ]
+  }, {
+    "name" : "member",
+    "type" : "com.sproof.sign.api.v1.client.SproofMember",
+    "modifiers" : [ ]
+  }, {
+    "name" : "close",
+    "type" : "Boolean",
+    "modifiers" : [ ]
+  } ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema" : "https://json-schema.axonivy.com/14.0/project/data-class.json",
+  "simpleName" : "PrepareSigningData",
+  "namespace" : "com.axonivy.connector.sproof.demo.PrepareSigning",
+  "fields" : [ {
+    "name" : "signerFirstName",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signerLastName",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signerEmail",
+    "modifiers" : [ ]
+  }, {
+    "name" : "createSignatureRequest",
+    "type" : "com.sproof.sign.api.v1.client.CreateSignatureRequest",
+    "modifiers" : [ ]
+  }, {
+    "name" : "docMemberId",
+    "modifiers" : [ ]
+  }, {
+    "name" : "memberId",
+    "modifiers" : [ ]
+  } ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema" : "https://json-schema.axonivy.com/14.0/project/data-class.json",
+  "simpleName" : "SproofDemoData",
+  "namespace" : "com.axonivy.connector.sproof.demo.SproofDemo",
+  "fields" : [ {
+    "name" : "fileName",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "fileContent",
+    "type" : "Binary",
+    "modifiers" : [ ]
+  }, {
+    "name" : "streamedContent",
+    "type" : "org.primefaces.model.StreamedContent",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signer1Email",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signer1FirstName",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signer1LastName",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signer2Email",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signer2FirstName",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "signer2LastName",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "usePlaceholders",
+    "type" : "Boolean",
+    "modifiers" : [ ]
+  }, {
+    "name" : "createSignatureRequest",
+    "type" : "com.sproof.sign.api.v1.client.CreateSignatureRequest",
+    "modifiers" : [ ]
+  }, {
+    "name" : "memberId",
+    "type" : "String",
+    "modifiers" : [ ]
+  }, {
+    "name" : "out",
+    "type" : "String",
+    "modifiers" : [ ]
+  } ]
+}
